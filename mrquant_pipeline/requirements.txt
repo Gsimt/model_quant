@@ -1,0 +1,5 @@
+# MRQuant pipeline
+torch>=2.1
+transformers>=5.0
+safetensors>=0.4
+requests>=2.28
